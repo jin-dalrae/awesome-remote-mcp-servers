@@ -1811,6 +1811,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [BirkinBagStock](https://birkinbagstock.com) `https://birkinbagstock.com/mcp`
   [![BirkinBagStock MCP connector](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.birkinbagstock/mcp)
   🔓 - Independent Hermès resale index: inventory, market prices, auction calendar and results.
+- [Cadinal LatchLoop](https://oncadinal.com) `https://oncadinal.com/mcp`
+  [![Cadinal LatchLoop MCP connector](https://glama.ai/mcp/connectors/com.oncadinal/latchloop/badges/score.svg)](https://glama.ai/mcp/connectors/com.oncadinal/latchloop)
+  🔓 - Pre-PO industrial automation & robotics part qualification: search 200 OEM-audited PLC/drive/actuator SKU guides, 200 HTTP-200-verified global OEMs (150 Non-China + 50 CN), and run Gate-1 scope checks.
 - [Cambridge China Bridge](https://camchinabridge.co.uk) `https://camchinabridge.co.uk/mcp`
   [![Cambridge China Bridge MCP connector](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.camchinabridge/sourcing)
   🔓 - UK import duty, landed cost, anti-dumping and UK compliance checks for goods from China, plus CNY and freight planning.
